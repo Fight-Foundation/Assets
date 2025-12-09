@@ -1,0 +1,11 @@
+{
+  "name": "Fighting Points: UFC 324",
+  "description": "Official Fighting Points for UFC 324. Earned by participating in the event.",
+  "image": "https://assets.fight.foundation/fp/images/324002.jpg",
+  "external_url": "https://fight.foundation/events/324002",
+  "attributes": [
+    { "trait_type": "Event", "value": "UFC 324" },
+    { "trait_type": "Season", "value": 324002 },
+    { "trait_type": "Type", "value": "Reputation" }
+  ]
+}
